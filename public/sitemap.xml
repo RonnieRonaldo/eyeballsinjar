@@ -1,8 +1,23 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://eyeballsinjar.com/</loc></url>
-<url><loc>https://eyeballsinjar.com/how-to</loc></url>
-<url><loc>https://eyeballsinjar.com/contact</loc></url>
-<url><loc>https://eyeballsinjar.com/fake-wet-specimen</loc></url>
-<url><loc>https://eyeballsinjar.com/cabinet-of-curiosities-decor</loc></url>
+  <url>
+    <loc>https://eyeballsinjar.com/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://eyeballsinjar.com/how-to</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://eyeballsinjar.com/contact</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://eyeballsinjar.com/fake-wet-specimen</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://eyeballsinjar.com/cabinet-of-curiosities-decor</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
 </urlset>
